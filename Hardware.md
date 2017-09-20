@@ -1,7 +1,7 @@
 Requirements:
 
 * computer -  raspberry pi (orange pi also works)
-[[images/rpi_standby.jpg]]
+![](images/rpi_standby.jpg)
 
 * imu - mpu9255 on i2c bus (other imu may work but are not supported)
 * [controller](controller) - pypilot motor controller on serial port
