@@ -6,7 +6,7 @@ I have a simple arduino-based nmea0183 receiver.  It integrates bmp280 data over
 
 1) red - gnd
 2) yellow - 5 volts
-3) green - wind direction (potentiometer
+3) green - wind direction (potentiometer from 6 to 354 degrees)  There is typically a 13 degree "deadband" directly into the wind with a single-brush potentiometer.
 4) black - wind speed (momentary switch closes and opens for each rotation of cups)
 
 It would be possible to use any anenometer which is based on a potentiometer to measure wind direction using this sketch.
