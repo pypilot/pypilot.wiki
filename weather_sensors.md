@@ -12,3 +12,12 @@ I have a simple arduino-based nmea0183 receiver.  It integrates bmp280 data over
 It would be possible to use any anenometer which is based on a potentiometer to measure wind direction using this sketch.
 
 ![](images/weather_sensors/weather_sensors_1.jpg)
+![](images/weather_sensors/weather_sensors_2.jpg)
+![](images/weather_sensors/weather_sensors_3.jpg)
+![](images/weather_sensors/weather_sensors_4.jpg)
+Pictured above, the arduino-based weather sensor.
+
+![](images/weather_sensors/weather_sensors_5.png)
+Pictured above, the weather sensors in OpenCPN
+![](images/weather_sensors/anenometer.jpg)
+Pictured above, the anenometer unit mounted to the back of my boat.
