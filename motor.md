@@ -16,7 +16,10 @@ If the ram is not powerful enough to compensate weather helm, it may still work 
 
 
 It is possible also to drive a trimtab or servo oar from the autopilot.
- 
+
+
+![](images/motor1.jpg)
+
 
 A typical brushed ram
 

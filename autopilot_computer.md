@@ -1,5 +1,6 @@
 raspberry pi all versions supported (0, 0W, A, B+, 2B, 3B tested)
 
+![](images/rpi_opened.jpg)
 ![](images/rpi_standby.jpg)
 ![](images/rpi_main_menu.jpg)
 ![](images/rpi_settings_menu.jpg)
