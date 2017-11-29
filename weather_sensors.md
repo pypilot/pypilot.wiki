@@ -25,3 +25,6 @@ Pictured above, the anenometer unit mounted to the back of my boat.
 
 ![](images/weather_sensors/weather_sensors_6.jpg)
 The above weather sensors read analog direction from a potentiometer and wind speed from a pulse generated from a magnet passing a magnetic reed switch.  The resulting wind speed and direction is displayed on the screen as well as transmitted over the serial port.
+
+A short video demonstrating the lcd display:
+https://vimeo.com/244756080
