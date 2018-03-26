@@ -5,18 +5,21 @@ This requires an IR sensor wired to the autopilot computer.
 If you are using tinypilot and have the autopilot computer, the ir sensor is already configured and wired to gpio pin 4.   These instructions assume tinypilot.  If using openplotter or another distribution, use the correct system command (eg: sudo service lirc stop) rather than "sudo sv d lircd"
 
 To calibrate and add a new type of remote, first ssh into the raspberry or otherwise access a terminal.  From here you will need to stop lirc if it is running:
-[code]
+
+`
 $ sudo sv down lircd
 $ sudo killall lircd
-[/code]
+`
+
 To test the remote:
-[code]
+`
 $ sudo mode2 -d /dev/lirc0
-[/code]
+`
+
 press buttons on the remote and look for output to see the remote is working.
 
 Now run irrecord to configure the keys
-[code]
+`
 $ sudo irrecord -d /dev/lirc0 test.conf
 If there already is a remote control of the same brand available at
 http://www.lirc.org/remotes/ you might also want to try using such a
@@ -106,31 +109,33 @@ Press RETURN to continue.
 ..............................
 No toggle bit mask found.
 Successfully written config file.
-[/code]
+`
 
 Inspect the generated file
-[code]
+`
 less test.conf
-[/code]
+`
+
 If you see "begin codes" then the recording is done.
 
 If you see "begin raw_codes" then you will have to run the calibration several times and repeat the keys until you record 2 different codes for each key.  From here, manually edit the config file to list both of the codes for each key.  The /etc/lircd.conf has an example of a remote that uses raw codes.
 
 Now append this remote to the config file
-[code]
+`
 tc@box:~$ cat test.conf /etc/lircd.conf > lircd.conf
 tc@box:~$ sudo cp lircd.conf /etc/lircd.conf 
-[/code]
+`
 
 Start lircd back up
-[code]
+`
 sudo sv up lircd
 sudo sv restart pypilot_lcdclient
-[/code]
+`
 
 Verify the new remote works.
 
 Store the changes for next reboot (tinypilot)
-[code]
+`
 filetool.sh -b
-[/code]
+`
+
