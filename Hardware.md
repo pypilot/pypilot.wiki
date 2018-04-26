@@ -10,3 +10,4 @@ Optional hardware includes:
 * user interface - nokia 5110 lcd on spi bus, and 5 key membrane
 * gps 
 * [weather sensors](weather_sensors)
+* [remote control](configuring-remote-control)
